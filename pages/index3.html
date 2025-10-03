@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Example</title>
+</head>
+<body>
+  <center>
+
+  <a href="../index.html">Page 1</a>
+  <a href="index2.html">Page 2</a>  
+  <a href="index3.html">Page 3</a>
+  <a href="index4.html">Page 4</a>
+  <a href="index5.html">Page 5</a>
+  <a href="index6.html">Page 6</a>
+</center>
+   <br> <br>
+
+  <form>
+    <fieldset>
+      <legend>Login</legend>
+      <label for="username">Username*</label><br>
+      <input type="text" id="username" name="username"><br><br>
+
+      <label for="password">Password*</label><br>
+      <input type="password" id="password" name="password"><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Gender*</legend>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Programming Skill</legend>
+      <input type="checkbox" id="java" name="skill" value="java">
+      <label for="java">Java</label>
+      <input type="checkbox" id="cpp" name="skill" value="cpp" checked>
+      <label for="cpp">C++</label>
+      <input type="checkbox" id="csharp" name="skill" value="csharp">
+      <label for="csharp">C#</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Fruit</legend>
+      <label for="fruit">Choose a fruit:</label>
+      <select id="fruit" name="fruit">
+        <option>Apple</option>
+        <option selected>Banana</option>
+        <option>Orange</option>
+        <option>Mango</option>
+      </select>
+    </fieldset>
+
+    <textarea rows="4" cols="40" placeholder="Enter your comment here"></textarea><br><br>
+
+    <input type="submit" value="SEND">
+    <input type="reset" value="RESET">
+  </form>
+</body>
+</html>
